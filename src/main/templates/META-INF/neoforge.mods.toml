@@ -1,0 +1,34 @@
+# modLoader / loaderVersion are MANDATORY on NeoForge 21.1.x (MC 1.21.0-1.21.9) and 20.x.
+# They are auto-defaulted on NeoForge 26.1+ but we declare them explicitly so backports never break.
+# See _docs/02_NEOFORGE_BEST_PRACTICES.md section 0.
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+issueTrackerURL="${issue_tracker_url}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+updateJSONURL="${update_json_url}"
+displayURL="${display_url}"
+logoFile="logo.png"
+credits="${mod_credits}"
+authors="${mod_authors}"
+description='''
+Hostile mobs grow stronger as you kill them. Each species (zombies, skeletons, creepers, withers — anything tagged #minecraft:is_monster) has its own world-wide kill counter; every 25 kills bumps the level, raising HP, attack damage, movement speed and bonus XP for every new spawn of that species. RPG-style level label above each mob. Server-side, fully configurable, vanilla clients can join.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

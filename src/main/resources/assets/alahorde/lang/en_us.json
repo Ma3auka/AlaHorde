@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Lv.%d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ %s have reached Level %d! They grow stronger...",
+
+  "alahorde.info.header": "=== AlaHorde Mob Progress ===",
+  "alahorde.info.empty": "No mobs killed yet. Get hunting.",
+  "alahorde.info.entry": "  %s  Lv.%d  (%d/%d kills)",
+  "alahorde.info.entry.maxlevel": "  %s  Lv.%d  (MAX)",
+
+  "alahorde.reset.all": "Reset progress for all mobs (%d species cleared).",
+  "alahorde.reset.one": "Reset progress for %s.",
+  "alahorde.reset.notfound": "No tracked progress for %s.",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "AlaHorde Server Settings",
+
+  "alahorde.configuration.general": "General",
+  "alahorde.configuration.scaling": "Stat scaling",
+  "alahorde.configuration.visuals": "Visuals",
+
+  "alahorde.configuration.enabled": "Enable AlaHorde",
+  "alahorde.configuration.killsPerLevel": "Kills per level",
+  "alahorde.configuration.maxLevel": "Max level",
+  "alahorde.configuration.excludedMobs": "Excluded mobs",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "HP gain per level",
+  "alahorde.configuration.dmgMultiplierPerLevel": "Damage gain per level",
+  "alahorde.configuration.speedMultiplierPerLevel": "Speed gain per level",
+  "alahorde.configuration.xpMultiplierPerLevel": "XP gain per level",
+
+  "alahorde.configuration.showLevelLabel": "Show level label above mobs",
+  "alahorde.configuration.showLevelUpMessage": "Show chat message on level-up",
+  "alahorde.configuration.levelUpMessageRadius": "Level-up message radius (-1 = server-wide)"
+}

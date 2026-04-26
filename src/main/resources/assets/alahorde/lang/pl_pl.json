@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Poz.%d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ %s osiągnęły poziom %d! Stają się silniejsze...",
+
+  "alahorde.info.header": "=== AlaHorde: Postęp mobów ===",
+  "alahorde.info.empty": "Jeszcze nikogo nie zabiłeś. Ruszaj na polowanie.",
+  "alahorde.info.entry": "  %s  Poz.%d  (%d/%d zabójstw)",
+  "alahorde.info.entry.maxlevel": "  %s  Poz.%d  (MAX)",
+
+  "alahorde.reset.all": "Zresetowano postęp dla wszystkich mobów (wyczyszczono %d gatunków).",
+  "alahorde.reset.one": "Zresetowano postęp dla %s.",
+  "alahorde.reset.notfound": "Brak śledzonego postępu dla %s.",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "Ustawienia serwera AlaHorde",
+
+  "alahorde.configuration.general": "Ogólne",
+  "alahorde.configuration.scaling": "Skalowanie statystyk",
+  "alahorde.configuration.visuals": "Wyświetlanie",
+
+  "alahorde.configuration.enabled": "Włącz AlaHorde",
+  "alahorde.configuration.killsPerLevel": "Zabójstw na poziom",
+  "alahorde.configuration.maxLevel": "Maksymalny poziom",
+  "alahorde.configuration.excludedMobs": "Wykluczone moby",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "Przyrost HP na poziom",
+  "alahorde.configuration.dmgMultiplierPerLevel": "Przyrost obrażeń na poziom",
+  "alahorde.configuration.speedMultiplierPerLevel": "Przyrost prędkości na poziom",
+  "alahorde.configuration.xpMultiplierPerLevel": "Przyrost XP na poziom",
+
+  "alahorde.configuration.showLevelLabel": "Pokaż etykietę poziomu nad mobami",
+  "alahorde.configuration.showLevelUpMessage": "Wiadomość na czacie przy awansie",
+  "alahorde.configuration.levelUpMessageRadius": "Zasięg wiadomości (-1 = cały serwer)"
+}

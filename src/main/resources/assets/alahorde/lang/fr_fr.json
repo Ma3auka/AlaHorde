@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Niv.%d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ Les %s ont atteint le niveau %d ! Ils deviennent plus forts...",
+
+  "alahorde.info.header": "=== AlaHorde : Progression des mobs ===",
+  "alahorde.info.empty": "Aucun mob tué pour l'instant. À la chasse.",
+  "alahorde.info.entry": "  %s  Niv.%d  (%d/%d tués)",
+  "alahorde.info.entry.maxlevel": "  %s  Niv.%d  (MAX)",
+
+  "alahorde.reset.all": "Progression réinitialisée pour tous les mobs (%d espèces effacées).",
+  "alahorde.reset.one": "Progression réinitialisée pour %s.",
+  "alahorde.reset.notfound": "Aucune progression suivie pour %s.",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "Paramètres serveur d'AlaHorde",
+
+  "alahorde.configuration.general": "Général",
+  "alahorde.configuration.scaling": "Progression des stats",
+  "alahorde.configuration.visuals": "Affichage",
+
+  "alahorde.configuration.enabled": "Activer AlaHorde",
+  "alahorde.configuration.killsPerLevel": "Kills par niveau",
+  "alahorde.configuration.maxLevel": "Niveau maximum",
+  "alahorde.configuration.excludedMobs": "Mobs exclus",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "Gain de PV par niveau",
+  "alahorde.configuration.dmgMultiplierPerLevel": "Gain de dégâts par niveau",
+  "alahorde.configuration.speedMultiplierPerLevel": "Gain de vitesse par niveau",
+  "alahorde.configuration.xpMultiplierPerLevel": "Gain d'XP par niveau",
+
+  "alahorde.configuration.showLevelLabel": "Afficher le niveau au-dessus des mobs",
+  "alahorde.configuration.showLevelUpMessage": "Message de chat lors du passage de niveau",
+  "alahorde.configuration.levelUpMessageRadius": "Rayon du message (-1 = serveur entier)"
+}

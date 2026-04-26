@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Lv.%d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ %s がレベル %d に到達しました!彼らはより強くなる…",
+
+  "alahorde.info.header": "=== AlaHorde: モブの進行状況 ===",
+  "alahorde.info.empty": "まだ誰も倒していない。狩りに行こう。",
+  "alahorde.info.entry": "  %s  Lv.%d  (%d/%d 撃破)",
+  "alahorde.info.entry.maxlevel": "  %s  Lv.%d  (最大)",
+
+  "alahorde.reset.all": "すべてのモブの進行状況をリセットしました(%d 種をクリア)。",
+  "alahorde.reset.one": "%s の進行状況をリセットしました。",
+  "alahorde.reset.notfound": "%s の進行状況は記録されていません。",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "AlaHorde サーバー設定",
+
+  "alahorde.configuration.general": "一般",
+  "alahorde.configuration.scaling": "ステータス成長",
+  "alahorde.configuration.visuals": "表示",
+
+  "alahorde.configuration.enabled": "AlaHorde を有効化",
+  "alahorde.configuration.killsPerLevel": "レベルアップに必要な撃破数",
+  "alahorde.configuration.maxLevel": "最大レベル",
+  "alahorde.configuration.excludedMobs": "除外モブ",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "レベルごとのHP増加",
+  "alahorde.configuration.dmgMultiplierPerLevel": "レベルごとの攻撃力増加",
+  "alahorde.configuration.speedMultiplierPerLevel": "レベルごとの速度増加",
+  "alahorde.configuration.xpMultiplierPerLevel": "レベルごとの経験値増加",
+
+  "alahorde.configuration.showLevelLabel": "モブの頭上にレベル表示",
+  "alahorde.configuration.showLevelUpMessage": "レベルアップ時にチャット通知",
+  "alahorde.configuration.levelUpMessageRadius": "通知範囲 (-1 = サーバー全体)"
+}

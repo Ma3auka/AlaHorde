@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Lv.%d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ %s 达到了 %d 级!它们变得更强了……",
+
+  "alahorde.info.header": "=== AlaHorde 怪物进度 ===",
+  "alahorde.info.empty": "还没有击杀任何怪物。去狩猎吧。",
+  "alahorde.info.entry": "  %s  Lv.%d  (%d/%d 击杀)",
+  "alahorde.info.entry.maxlevel": "  %s  Lv.%d  (满级)",
+
+  "alahorde.reset.all": "已重置所有怪物的进度(清除了 %d 个种类)。",
+  "alahorde.reset.one": "已重置 %s 的进度。",
+  "alahorde.reset.notfound": "%s 没有被追踪的进度。",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "AlaHorde 服务器设置",
+
+  "alahorde.configuration.general": "常规",
+  "alahorde.configuration.scaling": "属性成长",
+  "alahorde.configuration.visuals": "显示",
+
+  "alahorde.configuration.enabled": "启用 AlaHorde",
+  "alahorde.configuration.killsPerLevel": "升级所需击杀数",
+  "alahorde.configuration.maxLevel": "最高等级",
+  "alahorde.configuration.excludedMobs": "排除的怪物",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "每级生命值增长",
+  "alahorde.configuration.dmgMultiplierPerLevel": "每级攻击力增长",
+  "alahorde.configuration.speedMultiplierPerLevel": "每级速度增长",
+  "alahorde.configuration.xpMultiplierPerLevel": "每级经验值增长",
+
+  "alahorde.configuration.showLevelLabel": "在怪物头顶显示等级标签",
+  "alahorde.configuration.showLevelUpMessage": "升级时在聊天栏显示消息",
+  "alahorde.configuration.levelUpMessageRadius": "升级消息半径 (-1 = 全服)"
+}

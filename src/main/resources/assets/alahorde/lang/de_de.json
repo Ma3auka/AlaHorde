@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Stufe %d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ %s haben Stufe %d erreicht! Sie werden stärker...",
+
+  "alahorde.info.header": "=== AlaHorde: Mob-Fortschritt ===",
+  "alahorde.info.empty": "Noch keine Mobs getötet. Auf die Jagd.",
+  "alahorde.info.entry": "  %s  Stufe %d  (%d/%d Kills)",
+  "alahorde.info.entry.maxlevel": "  %s  Stufe %d  (MAX)",
+
+  "alahorde.reset.all": "Fortschritt für alle Mobs zurückgesetzt (%d Arten gelöscht).",
+  "alahorde.reset.one": "Fortschritt für %s zurückgesetzt.",
+  "alahorde.reset.notfound": "Kein Fortschritt für %s vorhanden.",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "AlaHorde Server-Einstellungen",
+
+  "alahorde.configuration.general": "Allgemein",
+  "alahorde.configuration.scaling": "Werte-Skalierung",
+  "alahorde.configuration.visuals": "Anzeige",
+
+  "alahorde.configuration.enabled": "AlaHorde aktivieren",
+  "alahorde.configuration.killsPerLevel": "Kills pro Stufe",
+  "alahorde.configuration.maxLevel": "Maximale Stufe",
+  "alahorde.configuration.excludedMobs": "Ausgeschlossene Mobs",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "HP-Zuwachs pro Stufe",
+  "alahorde.configuration.dmgMultiplierPerLevel": "Schadens-Zuwachs pro Stufe",
+  "alahorde.configuration.speedMultiplierPerLevel": "Geschwindigkeits-Zuwachs pro Stufe",
+  "alahorde.configuration.xpMultiplierPerLevel": "EP-Zuwachs pro Stufe",
+
+  "alahorde.configuration.showLevelLabel": "Stufen-Anzeige über Mobs",
+  "alahorde.configuration.showLevelUpMessage": "Chat-Nachricht bei Stufenaufstieg",
+  "alahorde.configuration.levelUpMessageRadius": "Nachrichten-Radius (-1 = serverweit)"
+}

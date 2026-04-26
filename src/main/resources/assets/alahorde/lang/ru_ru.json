@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Ур.%d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ %s достигли уровня %d! Они становятся сильнее...",
+
+  "alahorde.info.header": "=== AlaHorde: Прогресс мобов ===",
+  "alahorde.info.empty": "Пока никого не убил. Иди охоться.",
+  "alahorde.info.entry": "  %s  Ур.%d  (%d/%d убийств)",
+  "alahorde.info.entry.maxlevel": "  %s  Ур.%d  (МАКС)",
+
+  "alahorde.reset.all": "Сброшен прогресс для всех мобов (очищено видов: %d).",
+  "alahorde.reset.one": "Сброшен прогресс для %s.",
+  "alahorde.reset.notfound": "Нет отслеживаемого прогресса для %s.",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "Серверные настройки AlaHorde",
+
+  "alahorde.configuration.general": "Основные",
+  "alahorde.configuration.scaling": "Прокачка статов",
+  "alahorde.configuration.visuals": "Визуал",
+
+  "alahorde.configuration.enabled": "Включить AlaHorde",
+  "alahorde.configuration.killsPerLevel": "Убийств на уровень",
+  "alahorde.configuration.maxLevel": "Максимальный уровень",
+  "alahorde.configuration.excludedMobs": "Исключённые мобы",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "Прирост HP за уровень",
+  "alahorde.configuration.dmgMultiplierPerLevel": "Прирост урона за уровень",
+  "alahorde.configuration.speedMultiplierPerLevel": "Прирост скорости за уровень",
+  "alahorde.configuration.xpMultiplierPerLevel": "Прирост XP за уровень",
+
+  "alahorde.configuration.showLevelLabel": "Показывать уровень над мобом",
+  "alahorde.configuration.showLevelUpMessage": "Сообщение в чат при новом уровне",
+  "alahorde.configuration.levelUpMessageRadius": "Радиус оповещения (-1 = весь сервер)"
+}

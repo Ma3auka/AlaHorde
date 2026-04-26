@@ -1,0 +1,34 @@
+{
+  "alahorde.level.label": "Рів.%d",
+  "alahorde.levelup.message": "[AlaHorde] ⚠ %s досягли рівня %d! Вони стають сильнішими...",
+
+  "alahorde.info.header": "=== AlaHorde: Прогрес мобів ===",
+  "alahorde.info.empty": "Поки нікого не вбив. Іди на полювання.",
+  "alahorde.info.entry": "  %s  Рів.%d  (%d/%d вбивств)",
+  "alahorde.info.entry.maxlevel": "  %s  Рів.%d  (МАКС)",
+
+  "alahorde.reset.all": "Скинуто прогрес для всіх мобів (очищено видів: %d).",
+  "alahorde.reset.one": "Скинуто прогрес для %s.",
+  "alahorde.reset.notfound": "Немає відстежуваного прогресу для %s.",
+
+  "alahorde.configuration.title": "AlaHorde",
+  "alahorde.configuration.section.alahorde.server.toml": "Серверні налаштування AlaHorde",
+
+  "alahorde.configuration.general": "Основні",
+  "alahorde.configuration.scaling": "Прокачка статів",
+  "alahorde.configuration.visuals": "Візуал",
+
+  "alahorde.configuration.enabled": "Увімкнути AlaHorde",
+  "alahorde.configuration.killsPerLevel": "Вбивств на рівень",
+  "alahorde.configuration.maxLevel": "Максимальний рівень",
+  "alahorde.configuration.excludedMobs": "Виключені моби",
+
+  "alahorde.configuration.hpMultiplierPerLevel": "Приріст HP за рівень",
+  "alahorde.configuration.dmgMultiplierPerLevel": "Приріст шкоди за рівень",
+  "alahorde.configuration.speedMultiplierPerLevel": "Приріст швидкості за рівень",
+  "alahorde.configuration.xpMultiplierPerLevel": "Приріст XP за рівень",
+
+  "alahorde.configuration.showLevelLabel": "Показувати рівень над мобом",
+  "alahorde.configuration.showLevelUpMessage": "Повідомлення в чаті при новому рівні",
+  "alahorde.configuration.levelUpMessageRadius": "Радіус сповіщення (-1 = весь сервер)"
+}
