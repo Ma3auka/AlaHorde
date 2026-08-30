@@ -77,9 +77,10 @@ public final class AlaHordeCommand {
             MobProgress p = e.getValue();
             int level = p.currentLevel();
             int kills = p.killCount();
-            // Render the human-readable mob name ("Zombie", "Зомби") via the standard
-            // entity description id. Falls back to raw "namespace:path" only if the
-            // localization key is missing — which never happens for vanilla mobs.
+            // Render the mob name in the reader's own language through the standard entity
+            // description id, so "Zombie" arrives translated rather than as an id. Falls back
+            // to raw "namespace:path" only if the key is missing, which never happens for
+            // vanilla mobs.
             Component nameComp = Component.translatable(
                     "entity." + id.getNamespace() + "." + id.getPath());
             MutableComponent line;
