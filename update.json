@@ -1,10 +1,15 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/alahorde",
-  "26.1.2": {
-    "1.0.0": "Initial public release."
-  },
   "promos": {
+    "26.2-recommended": "1.1.0",
+    "26.2-latest": "1.1.0",
     "26.1.2-recommended": "1.0.0",
     "26.1.2-latest": "1.0.0"
+  },
+  "26.2": {
+    "1.1.0": "Fabric support: one code base, two jars. Moves to Minecraft 26.2. Display name is now 'Ala Horde'. Mod id unchanged, worlds and configs carry over."
+  },
+  "26.1.2": {
+    "1.0.0": "Initial public release."
   }
 }

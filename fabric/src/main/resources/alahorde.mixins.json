@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ma3auka.alahorde.fabric.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "comment": "Fabric-only. These stand in for two NeoForge events the Fabric API has no counterpart for: LivingExperienceDropEvent and RenderNameTagEvent.CanRender. The client one is not cosmetic - without it the level label draws through walls and works as an X-ray.",
+  "mixins": [
+    "LivingEntityExperienceMixin"
+  ],
+  "client": [
+    "client.MobRendererMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

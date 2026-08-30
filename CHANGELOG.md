@@ -1,11 +1,28 @@
 # Changelog
 
-All notable changes to AlaHorde will be documented in this file.
+All notable changes to Ala Horde will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [1.1.0] — 2026-08-30
+
+### Added
+- Fabric support. Ala Horde now ships as two jars built from one code base — `alahorde-fabric-26.2-1.1.0.jar` and `alahorde-neoforge-26.2-1.1.0.jar` — and behaves identically on both loaders.
+- Fabric config file at `config/alahorde.json`, with the same sections and keys as the NeoForge `alahorde-server.toml`.
+
+### Changed
+- Minecraft 26.2 (was 26.1.2). NeoForge 26.2.0.67, Fabric Loader 0.19.3, Fabric API 0.153.0+26.2, Java 25.
+- Display name is now written as **Ala Horde**, with a space, in the mod list on both loaders. The mod id is unchanged, so worlds and configs carry over.
+
+### Internal
+- All gameplay lives in a shared `common/` module compiled against plain Minecraft, with `fabric/` and `neoforge/` as thin adapters.
+- The level a mob spawned at is stored through one small interface, implemented per loader: a NeoForge attachment type and a Fabric data attachment. Both persist across reloads, default to 0 for mobs that predate the mod, and sync to clients — the last of which is what lets the label know which mobs are ours.
+- NeoForge keeps using its events. Fabric has no counterpart for experience drops or name-plate visibility, so those two hooks are mixins into the vanilla methods the NeoForge events fire around. The label-occlusion one is not cosmetic: without it the level label draws through walls and works as an X-ray.
+- `SavedDataType` gained a data-fixer argument in 26.2 and no longer compiles without it; the world data now declares `DataFixTypes.LEVEL`.
+- The settings snapshot hands out an immutable exclusion set, so a caller cannot silently change the rules for every other handler.
 
 ## [1.0.0] — 2026-04-26
 

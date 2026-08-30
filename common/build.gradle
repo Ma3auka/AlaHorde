@@ -1,0 +1,49 @@
+plugins {
+    id 'multiloader-common'
+    id 'net.neoforged.moddev'
+}
+
+neoForge {
+    // NeoForm, not a NeoForge version: this gives common/ a vanilla Minecraft classpath with no
+    // loader API on it, so a NeoForge-only call cannot slip into shared code unnoticed.
+    neoFormVersion = neo_form_version
+}
+
+dependencies {
+    testImplementation("org.junit.jupiter:junit-jupiter:${junit_version}")
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+test {
+    useJUnitPlatform()
+}
+
+configurations {
+    commonJava {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+    commonResources {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+}
+
+// Publish the source and resource DIRECTORIES for the loader projects to compile themselves.
+// `singleFile` means each of these source sets must keep exactly one source directory.
+artifacts {
+    commonJava sourceSets.main.java.sourceDirectories.singleFile
+    commonResources sourceSets.main.resources.sourceDirectories.singleFile
+}
+
+// Tell Gradle which loader this project's variants belong to, so it never resolves a Loom-remapped
+// variant where a NeoForge-remapped one is wanted, or vice versa.
+def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
+['apiElements', 'runtimeElements'].each { variant ->
+    configurations.named(variant) { attributes { attribute(loaderAttribute, 'common') } }
+}
+sourceSets.configureEach {
+    [it.compileClasspathConfigurationName, it.runtimeClasspathConfigurationName].each { variant ->
+        configurations.named(variant) { attributes { attribute(loaderAttribute, 'common') } }
+    }
+}
